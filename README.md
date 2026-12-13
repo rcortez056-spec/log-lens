@@ -58,7 +58,9 @@ MOST REPEATED PROBLEMS
       6x  error template render failed for page /checkout  (first 2026-12-13 09:00, last 2026-12-13 09:10)
 ```
 
-Open `examples/report.html` for the interactive timeline.
+Live demo of the interactive timeline: https://log-lens-examples.vercel.app
+
+The same file is in the repo at `examples/report.html`.
 
 ## Honest limits
 
